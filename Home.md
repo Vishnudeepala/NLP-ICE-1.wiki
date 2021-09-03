@@ -5,7 +5,7 @@ Intially, we will grab a web page content and  we will start analyzing the text 
 
 You can see from of printed output, output contains a lot of HTML tags that which need to be cleaned. 
 
-
+![](https://github.com/Vishnudeepala/NLP-ICE-1/blob/main/ICE-2.PNG)
 
 
 
